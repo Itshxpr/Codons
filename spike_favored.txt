@@ -1,0 +1,60 @@
+
+  ==========================================================================  
+  CODON USAGE BIAS SHIFT REPORT - Replicase vs Spike Protein  
+  ==========================================================================  
+
+  ▲ INCREASED FAVORABILITY (Spike more favored than Replicase
+  --------------------------------------------------------------------------  
+  Codon   Amino Acid              AA    Replicase Category    Spike Category      
+  --------------------------------------------------------------------------  
+  TTC     Phenylalanine           F     Highly Unfavored      Unfavored           
+  TCC     Serine                  S     Highly Unfavored      Unfavored           
+  TAC     Tyrosine                Y     Unfavored             Stable              
+  TGC     Cysteine                C     Highly Unfavored      Stable              
+  TGA     STOP                    _     Highly Unfavored      Favored             
+  CTC     Leucine                 L     Highly Unfavored      Unfavored           
+  CTG     Leucine                 L     Highly Unfavored      Unfavored           
+  CCC     Proline                 P     Highly Unfavored      Unfavored           
+  CCA     Proline                 P     Favored               Highly Favored      
+  CAC     Histidine               H     Unfavored             Favored             
+  ATC     Isoleucine              I     Highly Unfavored      Unfavored           
+  ACC     Threonine               T     Highly Unfavored      Favored             
+  AGC     Serine                  S     Highly Unfavored      Unfavored           
+  AGG     Arginine                R     Stable                Highly Favored      
+  GTC     Valine                  V     Highly Unfavored      Favored             
+  GCC     Alanine                 A     Unfavored             Favored             
+  GCA     Alanine                 A     Stable                Favored             
+  GAC     Aspartic_Acid           D     Unfavored             Favored             
+  GGC     Glycine                 G     Unfavored             Stable              
+  GGA     Glycine                 G     Unfavored             Stable              
+  GGG     Glycine                 G     Highly Unfavored      Stable              
+  --------------------------------------------------------------------------  
+  Total codons shifted UP:21
+
+  ▼ DECREASED FAVORABILITY (Spike less favored than Replicase)
+  --------------------------------------------------------------------------  
+  Codon   Amino Acid              AA    Replicase Category    Spike Category      
+  --------------------------------------------------------------------------  
+  TTA     Leucine                 L     Highly Favored        Favored             
+  TCT     Serine                  S     Highly Favored        Favored             
+  TAT     Tyrosine                Y     Favored               Stable              
+  TAA     STOP                    _     Highly Favored        Favored             
+  TGT     Cysteine                C     Highly Favored        Stable              
+  CTT     Leucine                 L     Highly Favored        Stable              
+  CTA     Leucine                 L     Unfavored             Highly Unfavored    
+  CCT     Proline                 P     Highly Favored        Favored             
+  CAT     Histidine               H     Favored               Unfavored           
+  CAG     Glutamine               Q     Unfavored             Highly Unfavored    
+  CGT     Arginine                R     Favored               Highly Unfavored    
+  ATA     Isoleucine              I     Stable                Unfavored           
+  ACT     Threonine               T     Highly Favored        Favored             
+  ACA     Threonine               T     Highly Favored        Favored             
+  AAG     Lysine                  K     Unfavored             Highly Unfavored    
+  GTT     Valine                  V     Highly Favored        Favored             
+  GTA     Valine                  V     Unfavored             Highly Unfavored    
+  GTG     Valine                  V     Unfavored             Highly Unfavored    
+  GCT     Alanine                 A     Highly Favored        Favored             
+  GAT     Aspartic_Acid           D     Favored               Unfavored           
+  GGT     Glycine                 G     Highly Favored        Stable              
+  --------------------------------------------------------------------------  
+  Total codons shifted DOWN:21

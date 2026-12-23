@@ -1,0 +1,65 @@
+Codon,AA_Name,AA_Code,RSCU_Replicase,RSCU_Spike,RSCU_Diff,RSCU_Pct_Diff,Replicase_Category,Spike_Category,Category_Change
+TTT,Phenylalanine,F,1.50,1.31,-0.20,-13.12,Favored,Favored,
+TTC,Phenylalanine,F,0.50,0.69,0.20,39.62,Highly Unfavored,Unfavored,UP
+TTA,Leucine,L,1.61,1.57,-0.05,-2.86,Highly Favored,Favored,DOWN
+TTG,Leucine,L,1.23,1.46,0.23,18.89,Favored,Favored,
+TCT,Serine,S,1.98,1.22,-0.76,-38.26,Highly Favored,Favored,DOWN
+TCC,Serine,S,0.43,0.78,0.35,81.48,Highly Unfavored,Unfavored,UP
+TCA,Serine,S,1.67,1.61,-0.06,-3.73,Highly Favored,Highly Favored,
+TCG,Serine,S,0.10,0.17,0.06,63.33,Highly Unfavored,Highly Unfavored,
+TAT,Tyrosine,Y,1.15,1.02,-0.13,-11.56,Favored,Stable,DOWN
+TAC,Tyrosine,Y,0.85,0.98,0.13,15.61,Unfavored,Stable,UP
+TAA,STOP,_,3.00,1.25,-1.75,-58.22,Highly Favored,Favored,DOWN
+TAG,STOP,_,0.00,0.45,0.45,0.00,Highly Unfavored,Highly Unfavored,
+TGT,Cysteine,C,1.63,1.02,-0.61,-37.34,Highly Favored,Stable,DOWN
+TGC,Cysteine,C,0.37,0.98,0.61,162.26,Highly Unfavored,Stable,UP
+TGA,STOP,_,0.00,1.29,1.29,0.00,Highly Unfavored,Favored,UP
+TGG,Tryptophan,W,1.00,1.00,0.00,0.00,Stable,Stable,
+CTT,Leucine,L,1.78,1.08,-0.70,-39.24,Highly Favored,Stable,DOWN
+CTC,Leucine,L,0.52,0.70,0.18,34.07,Highly Unfavored,Unfavored,UP
+CTA,Leucine,L,0.63,0.32,-0.31,-48.88,Unfavored,Highly Unfavored,DOWN
+CTG,Leucine,L,0.22,0.86,0.64,291.89,Highly Unfavored,Unfavored,UP
+CCT,Proline,P,2.11,1.13,-0.99,-46.69,Highly Favored,Favored,DOWN
+CCC,Proline,P,0.25,0.88,0.63,256.56,Highly Unfavored,Unfavored,UP
+CCA,Proline,P,1.55,1.63,0.08,5.11,Favored,Highly Favored,UP
+CCG,Proline,P,0.10,0.38,0.28,282.03,Highly Unfavored,Highly Unfavored,
+CAT,Histidine,H,1.39,0.83,-0.56,-40.25,Favored,Unfavored,DOWN
+CAC,Histidine,H,0.61,1.17,0.56,92.75,Unfavored,Favored,UP
+CAA,Glutamine,Q,1.30,1.55,0.25,19.20,Favored,Favored,
+CAG,Glutamine,Q,0.70,0.45,-0.25,-35.49,Unfavored,Highly Unfavored,DOWN
+CGT,Arginine,R,1.53,0.08,-1.46,-94.92,Favored,Highly Unfavored,DOWN
+CGC,Arginine,R,0.54,0.47,-0.07,-13.64,Highly Unfavored,Highly Unfavored,
+CGA,Arginine,R,0.32,0.23,-0.08,-25.97,Highly Unfavored,Highly Unfavored,
+CGG,Arginine,R,0.14,0.16,0.02,15.15,Highly Unfavored,Highly Unfavored,
+ATT,Isoleucine,I,1.55,1.48,-0.08,-5.06,Favored,Favored,
+ATC,Isoleucine,I,0.51,0.74,0.22,43.66,Highly Unfavored,Unfavored,UP
+ATA,Isoleucine,I,0.93,0.79,-0.15,-15.61,Stable,Unfavored,DOWN
+ATG,Methionine,M,1.00,1.00,0.00,0.00,Stable,Stable,
+ACT,Threonine,T,1.84,1.11,-0.73,-39.51,Highly Favored,Favored,DOWN
+ACC,Threonine,T,0.36,1.37,1.00,275.95,Highly Unfavored,Favored,UP
+ACA,Threonine,T,1.65,1.27,-0.39,-23.47,Highly Favored,Favored,DOWN
+ACG,Threonine,T,0.14,0.25,0.11,79.85,Highly Unfavored,Highly Unfavored,
+AAT,Asparagine,N,1.39,1.22,-0.17,-12.41,Favored,Favored,
+AAC,Asparagine,N,0.61,0.78,0.17,28.14,Unfavored,Unfavored,
+AAA,Lysine,K,1.27,1.49,0.22,17.27,Favored,Favored,
+AAG,Lysine,K,0.73,0.51,-0.22,-30.04,Unfavored,Highly Unfavored,DOWN
+AGT,Serine,S,1.55,1.50,-0.05,-3.29,Favored,Favored,
+AGC,Serine,S,0.27,0.72,0.46,172.22,Highly Unfavored,Unfavored,UP
+AGA,Arginine,R,2.57,3.04,0.47,18.18,Highly Favored,Highly Favored,
+AGG,Arginine,R,0.90,2.03,1.12,124.55,Stable,Highly Favored,UP
+GTT,Valine,V,2.07,1.46,-0.61,-29.32,Highly Favored,Favored,DOWN
+GTC,Valine,V,0.47,1.46,1.00,213.95,Highly Unfavored,Favored,UP
+GTA,Valine,V,0.85,0.59,-0.26,-30.77,Unfavored,Highly Unfavored,DOWN
+GTG,Valine,V,0.62,0.49,-0.13,-21.05,Unfavored,Highly Unfavored,DOWN
+GCT,Alanine,A,2.16,1.10,-1.05,-48.84,Highly Favored,Favored,DOWN
+GCC,Alanine,A,0.60,1.10,0.50,83.51,Unfavored,Favored,UP
+GCA,Alanine,A,1.07,1.24,0.17,15.81,Stable,Favored,UP
+GCG,Alanine,A,0.17,0.55,0.38,224.67,Highly Unfavored,Highly Unfavored,
+GAT,Aspartic_Acid,D,1.27,0.67,-0.60,-47.51,Favored,Unfavored,DOWN
+GAC,Aspartic_Acid,D,0.73,1.33,0.60,82.68,Unfavored,Favored,UP
+GAA,Glutamic_Acid,E,1.47,1.58,0.11,7.21,Favored,Favored,
+GAG,Glutamic_Acid,E,0.53,0.42,-0.11,-20.13,Highly Unfavored,Highly Unfavored,
+GGT,Glycine,G,2.59,0.92,-1.67,-64.36,Highly Favored,Stable,DOWN
+GGC,Glycine,G,0.64,0.92,0.28,43.41,Unfavored,Stable,UP
+GGA,Glycine,G,0.67,1.08,0.40,59.70,Unfavored,Stable,UP
+GGG,Glycine,G,0.09,1.08,0.98,1071.15,Highly Unfavored,Stable,UP
